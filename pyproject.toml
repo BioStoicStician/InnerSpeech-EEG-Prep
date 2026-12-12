@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "innerspeechprep"
+version = "1.0.0"
+description = "MNE-Python preprocessing pipeline for the BIDS Inner Speech EEG dataset."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+authors = [{ name = "Sakib Abrar Hossain" }]
+dependencies = [
+    "mne",
+    "numpy",
+]
+
+[project.scripts]
+innerspeechprep = "innerspeechprep.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["innerspeechprep*"]
